@@ -12,7 +12,6 @@
 > **A year and a half ago I was scanning barcodes in a warehouse in the Netherlands.**
 > **Since then: an app on the Microsoft Store, and a game built in 48 days of nights after taxi shifts.**
 >
-> Everything I have built has earned 70 zł. I keep building anyway, in public, where you can check every line.
 
 <img width="880" height="131" alt="readme-banner" src="https://github.com/user-attachments/assets/a2b4ddc1-0ac8-46b1-a682-7c22b21e03b8" />
 
