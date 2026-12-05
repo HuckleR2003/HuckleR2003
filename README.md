@@ -12,9 +12,9 @@
 > **Two years ago I decided to believe in myself again.**
 > **Since then: a warehouse in the Netherlands, a taxi in Radom, an app on the Microsoft Store downloaded in 61 countries, a game, and on 1 December 2026 my first contract as a developer.**
 
-<img width="880" height="131" alt="readme-banner" src="https://github.com/user-attachments/assets/a2b4ddc1-0ac8-46b1-a682-7c22b21e03b8" />
+<img width="880" height="131" alt="banner" src="https://github.com/user-attachments/assets/83985c51-7b3f-4764-a846-fb387d24d2f1" />
 
-##### 🇵🇱 **#47 in [Top GitHub Committers](https://committers.top/poland.html) in Poland.**
+##### 🇵🇱 **#37 in [Top GitHub Committers](https://committers.top/poland.html) in Poland.**
 </div>
 
 ---
